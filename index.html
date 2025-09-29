@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página estilo Persona 5 SPA</title>
+
+  <!-- Fuente estilo cómic/graffiti -->
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <nav class="navbar">
+    <ul class="nav-list">
+      <li><a href="#" data-section="inicio">Inicio</a></li>
+      <li><a href="#" data-section="perfil">Perfil</a></li>
+      <li><a href="#" data-section="mensajes">Mensajes</a></li>
+      <li><a href="#" data-section="config">Configuración</a></li>
+    </ul>
+  </nav>
+
+  <!-- Contenido principal -->
+  <div class="overlay">
+
+    <!-- Secciones -->
+  <section id="inicio" class="seccion activa">
+    <h2 class="subtitulo">Phantom Board</h2>
+  
+      <!-- Formulario de publicación -->
+  <div class="post-form">
+    <textarea id="postInput" placeholder="Escribe tu publicación..."></textarea>
+  
+    <!-- Botón estilo Persona 5 para subir imagen -->
+    <label class="boton-p5 file-label">
+      📷 Subir foto
+      <input type="file" id="postImgInput" accept="image/*" hidden>
+    </label>
+
+    <button id="postBtn" class="boton-p5">Publicar</button>
+  </div>
+  
+    <!-- Contenedor de publicaciones -->
+    <div id="postsContainer" class="posts-container"></div>
+  </section>
+
+    <section id="perfil" class="seccion">
+      <h2 class="subtitulo">Perfil</h2>
+      <p class="dialogo">Ingresa tu nombre y elige tu imagen:</p>
+      <input type="text" id="username" placeholder="Tu nombre" class="input-p5">
+      <input type="file" id="userimg" accept="image/*" class="input-p5">
+      <div id="preview">
+        <h3 id="nameDisplay"></h3>
+        <img id="imgDisplay" src="" alt="" class="perfil-img">
+      </div>
+    </section>
+
+    <section id="mensajes" class="seccion">
+    <h2 class="subtitulo">Mensajes</h2>
+
+    <div id="chat" class="chat-container">
+        <!-- Los mensajes aparecerán aquí -->
+    </div>
+
+    <div class="chat-input-container">
+        <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." class="input-p5">
+        <button id="sendBtn" class="boton-p5">Enviar</button>
+    </div>
+    </section>
+
+    <section id="config" class="seccion">
+      <h2 class="subtitulo">Configuración</h2>
+      <p class="dialogo">Opciones de configuración de tu página.</p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
