@@ -474,18 +474,23 @@ body {
   text-align: left;
 }
 
-/* Responsivo en móviles */
+/* --- Ajustes responsivos --- */
 @media (max-width: 768px) {
-  .overlay, .posts-container, .post-form {
+
+  /* Hacer que contenedores principales ocupen todo el ancho */
+  .overlay,
+  .posts-container,
+  .post-form,
+  .chat-container {
     width: 95%;
     margin: 10px auto;
     padding: 10px;
   }
 
+  /* Reducir tamaños de fuentes */
   .titulo {
     font-size: 2rem;
   }
-
   .subtitulo {
     font-size: 1.5rem;
   }
@@ -494,7 +499,42 @@ body {
     padding: 15px;
   }
 
-  .chat-container {
-    width: 95%;
+  /* NAVBAR vertical */
+  .nav-list {
+    flex-direction: column; /* ahora en columna */
+    gap: 10px;
+  }
+
+  .nav-list li a {
+    display: block;
+    width: 90%;
+    margin: 0 auto;
+    font-size: 1rem;
+  }
+
+  /* Chat: burbujas más angostas */
+  .chat-message .bubble {
+    max-width: 80%;
+    font-size: 1rem;
+  }
+
+  /* Inputs y botones ocupan todo */
+  .input-p5,
+  .boton-p5,
+  .file-label {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  /* Imagen de perfil y posts más pequeñas */
+  .perfil-img,
+  .post-header img {
+    max-width: 100px;
+    max-height: 100px;
+  }
+
+  .post img.post-img {
+    max-height: 200px;
   }
 }
